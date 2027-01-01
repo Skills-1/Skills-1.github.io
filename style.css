@@ -455,3 +455,11 @@ button.btn:focus-visible{outline:2px solid var(--signal);outline-offset:3px;}
 .ico-phone{color:var(--signal);}
 .phone-link{display:inline-flex;align-items:center;gap:9px;}
 .phone-link .ico{width:18px;height:18px;vertical-align:0;}
+
+/* long validation codes wrap instead of overflowing the card */
+.cred dd,.cert dd{overflow-wrap:anywhere;}
+
+/* long button labels may wrap on small screens */
+.bulk .btn{white-space:normal;text-align:left;}
+
+.nb{white-space:nowrap;}
